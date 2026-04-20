@@ -1,0 +1,12 @@
+.DS_Store
+
+# Dependencies / build output
+Front/node_modules/
+Front/.next/
+
+# Local caches created during install/run
+Front/.cache/
+
+# Vercel / Next local artifacts
+Front/.vercel/
+
