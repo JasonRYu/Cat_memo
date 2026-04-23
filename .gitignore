@@ -10,3 +10,6 @@ Front/.cache/
 # Vercel / Next local artifacts
 Front/.vercel/
 
+# Env files (secrets)
+Front/.env*.local
+

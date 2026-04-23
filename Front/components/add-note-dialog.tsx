@@ -17,7 +17,7 @@ import type { Note } from "@/app/page"
 interface AddNoteDialogProps {
   open: boolean
   onOpenChange: (open: boolean) => void
-  onAdd: (note: Omit<Note, "id" | "createdAt">) => void
+  onAdd: (note: Omit<Note, "id" | "createdAt" | "updatedAt">) => void
   initialNote?: Note
   isEditing?: boolean
 }

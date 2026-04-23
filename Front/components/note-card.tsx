@@ -73,7 +73,7 @@ export function NoteCard({ note, onEdit, onDelete, onTogglePin }: NoteCardProps)
           {note.content}
         </p>
         <p className="mt-4 text-xs text-muted-foreground/70">
-          {note.createdAt.toLocaleDateString("ko-KR", {
+          {new Date(note.createdAt).toLocaleDateString("ko-KR", {
             year: "numeric",
             month: "short",
             day: "numeric",
